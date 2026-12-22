@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logs/
+run.png
+models/policy_selftrained.zip
+.venv/
